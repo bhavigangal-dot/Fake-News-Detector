@@ -85,3 +85,4 @@ This application is an educational machine learning project. Its predictions are
 ## Author
 
 Created as a machine learning project using Python and Streamlit.
+<img width="1891" height="1000" alt="image" src="https://github.com/user-attachments/assets/5c0c5985-be65-42d7-981c-8eb079741726" />
